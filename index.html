@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio website</title>
+    <style>
+        /* --- General Styling --- */
+        :root {
+            --background-color: #121212; /* Dark/Black */
+            --text-color: #E0E0E0;      /* Light Gray */
+            --accent-color: #BB86FC;    /* Vibrant Purple */
+            --secondary-color: #333333; /* Dark Gray for cards */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Consolas', 'Courier New', monospace; /* Techy Monospace Font */
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* --- Header/Profile Section --- */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--accent-color);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: var(--accent-color);
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: var(--text-color);
+        }
+
+        /* --- Section Styling --- */
+        .section {
+            padding: 20px 0;
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: var(--accent-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        /* --- Card Styling (for Education/Achievements) --- */
+        .card {
+            background-color: var(--secondary-color);
+            border-left: 3px solid var(--accent-color);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.8);
+        }
+
+        .card h3 {
+            color: var(--accent-color);
+            margin-bottom: 5px;
+            font-size: 1.2em;
+        }
+
+        .card p.meta {
+            font-style: italic;
+            color: #AAAAAA;
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card ul li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 5px;
+        }
+        
+        /* Custom bullet point for techy look */
+        .card ul li::before {
+            content: '>'; 
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* --- Contact Section --- */
+        #contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        #contact-info a:hover {
+            color: #FFFFFF; /* White on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <h1>Rajrupa Das</h1>
+            <p>// B.Tech Computer Science Student with a specialization in AI and ML //</p>
+            <p> An AIML student with expertise in C, Java, C++, and Python. I specialize in building autonomous systems and AI models for physical-world applications.
+ * Robotics & Embedded Systems: Experience with Pixhawk, Raspberry Pi, and the Zephyr RTOS.
+ * Sensor Fusion & Control: Proficient in UKF and SMC.
+ * Computer Vision & AI/ML: Building LSTM models for satellite orbit prediction.
+My work is focused on the intersection of space systems, robotics, and ML.</p>
+        </header>
+
+        <section class="section" id="education">
+            <h2>&lt;EDUCATION HISTORY&gt;</h2>
+            
+            <div class="card">
+                <h3>B.Tech, Computer Science & Engineering with a specialization in AI and ML</h3>
+                <p class="meta"> SRM Institute of Science and Technology | Chennai, Tamil Nadu</p>
+                <p class="meta">Expected Graduation: 2028 | Current CGPA: 9.86</p>
+                <ul>
+                    <li>Key Courses: Data Structures & Algorithms, Operating Systems, Database Management Systems, Object-Oriented Programming.</li>
+                    <li>Technical Skills: C++, Python, Java, HTML/CSS/JS, Zephyr RTOS.</li>
+                </ul>
+            </div>            
+        </section>
+        
+        ---
+        
+        <section class="section" id="achievements">
+            <h2>&lt;ACHIEVEMENTS LOG&gt;</h2>
+            
+            <div class="card">
+                <h3>Florida International University, USA Ideathon Award Winner</h3>
+                <p class="meta">Thematic Award | March 2025</p>
+                <ul>
+                    <li>Secured 1st Place in the international competetion.</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Published Researcher</h3>
+                <p class="meta">Short Term Load Forcasting Using CNN-LSTM | December/2025</p>
+                <ul>
+                    <li>Real-time prediction.</li>
+                    <li>Potential to make Solar energy integration more effecient.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Certifications</h3>
+                <p class="meta">Gold + Elite NPTEL Certificate | 2025</p>
+                <ul>
+                    <li>Programming in Java Certification .</li>
+                    <li>Coordinated by IIT Kharagpur.</li>
+                </ul>
+            </div>
+        </section>
+
+        ---
+
+        <section class="section" id="contact">
+            <h2>&lt;CONTACT_INFO&gt;</h2>
+            <div class="card" id="contact-info">
+                <p>Email: <a href="mailto:rajrupadas6@gmail.com">rajrupadas6@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/rajrupa-das-8b9597324/" target="_blank">linkedin.com/in/rajrupa-das-8b9597324/</a></p>
+                <p>GitHub: <a href="https://github.com/RajrupaDas" target="_blank">github.com/RajrupaDas</a></p>
+                <p>Phone: <a href="tel:+919163674646">+91 9163674646</a></p>
+            </div>
+        </section>
+        
+    </div>
+</body>
+</html>
